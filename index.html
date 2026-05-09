@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tavolino — Restaurant in Sarajevo</title>
+  <meta name="description" content="Tavolino Restaurant in Sarajevo. Modern Mediterranean & Bosnian kitchen. Pasta, pizza, risotto, breakfast, wok and more on Džemala Bijedića 25F." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Tavolino home">
+        <span class="nav__brand-mark">T</span>
+        <span class="nav__brand-text">Tavolino</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a href="tel:+387061479953" class="nav__cta">Call · 061 479 953</a>
+      <button class="nav__burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="eyebrow">Sarajevo · Est. Tavolino</p>
+        <h1 class="hero__title">
+          <span class="hero__line">A table</span>
+          <span class="hero__line hero__line--italic">where flavor</span>
+          <span class="hero__line">comes home.</span>
+        </h1>
+        <p class="hero__lede">
+          Slow-cooked Bosnian classics, hand-tossed pizza, fresh pasta and bold
+          Mediterranean plates — served in a warm, modern dining room on
+          Džemala Bijedića.
+        </p>
+        <div class="hero__cta">
+          <a href="#menu" class="btn btn--primary">Explore the Menu</a>
+          <a href="https://glovoapp.com" target="_blank" rel="noopener" class="btn btn--ghost">Order on Glovo →</a>
+        </div>
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">4.8</span>
+            <span class="hero__meta-label">★ · 84 Google reviews</span>
+          </div>
+          <div class="hero__meta-divider" aria-hidden="true"></div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">KM 10–30</span>
+            <span class="hero__meta-label">per person</span>
+          </div>
+          <div class="hero__meta-divider" aria-hidden="true"></div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">Open</span>
+            <span class="hero__meta-label">Closes 11 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span></span> Scroll
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about__grid">
+        <div class="about__copy">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">
+            Honest food. <em>Quietly</em> exceptional.
+          </h2>
+          <p class="lede">
+            Tavolino is a hidden gem just off the river — a kitchen built on
+            fresh ingredients, careful technique, and the kind of warm service
+            that makes you stay an extra hour.
+          </p>
+          <p>
+            Whether you're here for a quick lunch, a long dinner, or a slow
+            breakfast on the weekend, every plate is made from scratch when
+            you order it. That's our promise.
+          </p>
+          <ul class="about__chips">
+            <li>Bosnian classics</li>
+            <li>Italian kitchen</li>
+            <li>Wok & curry</li>
+            <li>Vegetarian menu</li>
+            <li>Breakfast all morning</li>
+          </ul>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num">12+</span>
+            <span class="stat__label">Years on the table</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">60+</span>
+            <span class="stat__label">Dishes on the menu</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">100%</span>
+            <span class="stat__label">Made to order</span>
+          </div>
+          <div class="stat stat--accent">
+            <span class="stat__num">4.8★</span>
+            <span class="stat__label">Loved by guests</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="menu__head">
+          <p class="eyebrow">Menu</p>
+          <h2 class="section-title">From <em>čorba</em> to dolce.</h2>
+          <p class="lede">
+            Pick a category. Every dish is prepared fresh — please allow a few
+            extra minutes during peak hours.
+          </p>
+        </div>
+
+        <div class="menu__tabs" role="tablist" id="menuTabs"></div>
+        <div class="menu__grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <div class="reviews__head">
+          <p class="eyebrow">Reviews</p>
+          <h2 class="section-title">
+            <span class="reviews__rating">4.8★</span>
+            from 84 guests on Google
+          </h2>
+        </div>
+        <div class="reviews__grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit">
+      <div class="container visit__grid">
+        <div class="visit__copy">
+          <p class="eyebrow">Visit</p>
+          <h2 class="section-title">Find your table.</h2>
+          <p class="lede">
+            We're tucked away on Džemala Bijedića — easy to miss, worth the
+            search. Walk in, call ahead, or order to your door.
+          </p>
+
+          <dl class="visit__details">
+            <div>
+              <dt>Address</dt>
+              <dd>Džemala Bijedića 25F<br/>Sarajevo 71000, BiH</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+387061479953">061 479 953</a></dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Open daily · closes 11 PM</dd>
+            </div>
+            <div>
+              <dt>Delivery</dt>
+              <dd><a href="https://glovoapp.com" target="_blank" rel="noopener">Order on Glovo</a> · Yemeksepeti</dd>
+            </div>
+          </dl>
+
+          <div class="visit__cta">
+            <a href="tel:+387061479953" class="btn btn--primary">Reserve a table</a>
+            <a href="https://maps.google.com/?q=Tavolino+Restaurant+Sarajevo" target="_blank" rel="noopener" class="btn btn--ghost">Directions →</a>
+          </div>
+        </div>
+        <div class="visit__map" aria-hidden="true">
+          <iframe
+            title="Map to Tavolino Restaurant"
+            src="https://www.google.com/maps?q=Tavolino+Restaurant+Sarajevo&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__brand-mark">T</span>
+        <span>Tavolino Restaurant</span>
+      </div>
+      <p class="footer__line">Džemala Bijedića 25F · Sarajevo · 061 479 953</p>
+      <p class="footer__small">© <span id="year"></span> Tavolino. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
